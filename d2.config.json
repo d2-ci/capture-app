@@ -13,7 +13,7 @@
     }
   ],
   "viteConfigExtensions": "./vite.config.mts",
-  "version": "107.9.10",
+  "version": "107.10.1",
   "entryPoints": {
     "app": "index.html"
   }
